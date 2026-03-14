@@ -1,0 +1,215 @@
+/* ═══════════════════════════════════════════════════
+   ANIMATIONS & REVEAL EFFECTS
+   ═══════════════════════════════════════════════════ */
+
+/* ── Reveal Up ─────────────────────────────────── */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(32px);
+    animation: reveal-up-anim 0.8s var(--ease-smooth) both;
+    animation-delay: var(--delay, 0s);
+  }
+  
+  @keyframes reveal-up-anim {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* ── Scroll Reveal ─────────────────────────────── */
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s var(--ease-smooth), transform 0.7s var(--ease-smooth);
+  }
+  
+  .scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .scroll-reveal.delay-1 { transition-delay: 0.1s; }
+  .scroll-reveal.delay-2 { transition-delay: 0.2s; }
+  .scroll-reveal.delay-3 { transition-delay: 0.3s; }
+  .scroll-reveal.delay-4 { transition-delay: 0.4s; }
+  .scroll-reveal.delay-5 { transition-delay: 0.5s; }
+  
+  /* ── Slide from Left ───────────────────────────── */
+  .scroll-reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.7s var(--ease-smooth), transform 0.7s var(--ease-smooth);
+  }
+  .scroll-reveal-left.revealed {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  /* ── Slide from Right ──────────────────────────── */
+  .scroll-reveal-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.7s var(--ease-smooth), transform 0.7s var(--ease-smooth);
+  }
+  .scroll-reveal-right.revealed {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  /* ── Fade In ───────────────────────────────────── */
+  .scroll-fade {
+    opacity: 0;
+    transition: opacity 0.9s var(--ease-smooth);
+  }
+  .scroll-fade.revealed {
+    opacity: 1;
+  }
+  
+  /* ── Scale Up ──────────────────────────────────── */
+  .scroll-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.6s var(--ease-smooth), transform 0.6s var(--ease-spring);
+  }
+  .scroll-scale.revealed {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  /* ── Glitch Effect (hero name hover) ──────────── */
+  @keyframes glitch {
+    0%   { clip-path: inset(40% 0 61% 0); transform: skew(-5deg); }
+    10%  { clip-path: inset(92% 0 1% 0);  transform: skew(-1deg); }
+    20%  { clip-path: inset(43% 0 1% 0);  transform: skew(5deg);  }
+    30%  { clip-path: inset(25% 0 58% 0); transform: skew(-3deg); }
+    40%  { clip-path: inset(54% 0 7% 0);  transform: skew(2deg);  }
+    50%  { clip-path: inset(58% 0 43% 0); transform: skew(-4deg); }
+    60%  { clip-path: inset(20% 0 61% 0); transform: skew(3deg);  }
+    70%  { clip-path: inset(11% 0 40% 0); transform: skew(-2deg); }
+    80%  { clip-path: inset(49% 0 27% 0); transform: skew(1deg);  }
+    90%  { clip-path: inset(73% 0 5% 0);  transform: skew(-4deg); }
+    100% { clip-path: inset(40% 0 61% 0); transform: skew(5deg);  }
+  }
+  
+  /* ── Loading Bar ───────────────────────────────── */
+  @keyframes loading-bar {
+    from { width: 0%; }
+    to   { width: 100%; }
+  }
+  
+  /* ── Float animation for code card ────────────── */
+  @keyframes float {
+    0%,100% { transform: translateY(0px); }
+    50%      { transform: translateY(-10px); }
+  }
+  .code-card {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  /* ── Skill pill pop ────────────────────────────── */
+  .skill-pill {
+    animation: none;
+  }
+  .skill-category:hover .skill-pill {
+    animation: pill-pop 0.3s var(--ease-spring) both;
+  }
+  .skill-category:hover .skill-pill:nth-child(1) { animation-delay: 0.00s; }
+  .skill-category:hover .skill-pill:nth-child(2) { animation-delay: 0.04s; }
+  .skill-category:hover .skill-pill:nth-child(3) { animation-delay: 0.08s; }
+  .skill-category:hover .skill-pill:nth-child(4) { animation-delay: 0.12s; }
+  .skill-category:hover .skill-pill:nth-child(5) { animation-delay: 0.16s; }
+  .skill-category:hover .skill-pill:nth-child(6) { animation-delay: 0.20s; }
+  
+  @keyframes pill-pop {
+    from { transform: scale(0.95); }
+    to   { transform: scale(1); }
+  }
+  
+  /* ── GitHub card pulse border ──────────────────── */
+  @keyframes border-pulse {
+    0%,100% { border-color: var(--border-subtle); }
+    50%      { border-color: var(--border-accent); }
+  }
+  
+  /* ── Scan line effect ──────────────────────────── */
+  @keyframes scanline {
+    0%   { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+  }
+  
+  /* ── Typing cursor ─────────────────────────────── */
+  @keyframes type-cursor {
+    0%,100% { border-right-color: var(--accent-primary); }
+    50%      { border-right-color: transparent; }
+  }
+  
+  /* ── Shimmer on tech badges ────────────────────── */
+  .tech-badge {
+    position: relative;
+    overflow: hidden;
+  }
+  .tech-badge::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0,229,255,0.08) 50%,
+      transparent 100%
+    );
+    transform: translateX(-100%);
+    transition: transform 0.6s;
+  }
+  .tech-badge:hover::after {
+    transform: translateX(100%);
+  }
+  
+  /* ── Contact card slide bar ────────────────────── */
+  .contact-card {
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-card::after {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--accent-primary);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.3s var(--ease-smooth);
+  }
+  .contact-card:hover::after {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  
+  /* ── Section header underline grow ────────────── */
+  .section-header {
+    position: relative;
+  }
+  .section-header::before {
+    content: '';
+    position: absolute;
+    bottom: -24px;
+    left: 0;
+    width: 48px;
+    height: 2px;
+    background: var(--accent-primary);
+    transition: width 0.5s var(--ease-smooth);
+  }
+  .section-header.revealed::before {
+    width: 80px;
+  }
+  
+  /* ── Page transition ───────────────────────────── */
+  .page-load {
+    animation: page-fade 0.5s ease both;
+  }
+  @keyframes page-fade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  

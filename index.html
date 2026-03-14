@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadhasivam Gokul — Java Backend Developer</title>
+  <meta name="description" content="Java Backend Developer based in Japan. Passionate about building robust backend systems with Java, Spring Boot, and MySQL." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">{</span>
+        <span class="logo-text">G</span>
+        <span class="logo-bracket">}</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link active">home</a></li>
+        <li><a href="#about"    class="nav-link">about</a></li>
+        <li><a href="#skills"   class="nav-link">skills</a></li>
+        <li><a href="#projects" class="nav-link">projects</a></li>
+        <li><a href="#contact"  class="nav-link">contact</a></li>
+      </ul>
+      <a href="Resume.pdf/resume.pdf" download class="nav-resume-btn">
+        <i class="fas fa-download"></i> Resume
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-up" style="--delay: 0.1s">
+        <span class="eyebrow-dot"></span>
+        <span>Available for work in Japan</span>
+        <span class="eyebrow-dot"></span>
+      </div>
+
+      <h1 class="hero-name reveal-up" style="--delay: 0.25s">
+        Sadhasivam<br /><span class="name-accent">Gokul</span>
+      </h1>
+
+      <div class="hero-title-wrapper reveal-up" style="--delay: 0.4s">
+        <span class="title-line"></span>
+        <span class="hero-title" id="typedTitle"></span>
+        <span class="cursor-blink">_</span>
+        <span class="title-line"></span>
+      </div>
+
+      <p class="hero-tagline reveal-up" style="--delay: 0.55s">
+        Building robust backend systems with Java &amp; Spring Boot.<br />
+        Solving problems with clean, efficient code.
+      </p>
+
+      <div class="hero-cta reveal-up" style="--delay: 0.7s">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up" style="--delay: 0.85s">
+        <div class="stat-item">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">FS</span>
+          <span class="stat-label">Full Stack Project</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">JP</span>
+          <span class="stat-label">Based in Japan</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 01 — about me</span>
+        <h2 class="section-title">The <span class="highlight">Developer</span> Behind the Code</h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a passionate Java backend developer with a strong foundation in object-oriented programming, data structures, and backend logic — driven by a deep love for problem-solving.
+          </p>
+          <p class="about-body">
+            Currently based in <strong class="text-accent">Japan</strong>, I'm actively seeking backend developer opportunities at software companies where I can contribute, grow, and ship real-world systems. My journey is fueled by curiosity: I enjoy deconstructing complex problems and engineering clean, maintainable solutions.
+          </p>
+          <p class="about-body">
+            Beyond writing code, I dedicate time to consistent <strong class="text-accent">DSA practice</strong> — sharpening my algorithmic thinking across arrays, strings, and linked lists. I believe that a developer who understands the "why" behind their code writes better software.
+          </p>
+          <div class="about-quick-facts">
+            <div class="fact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Japan &#127471;&#127477;</span>
+            </div>
+            <div class="fact-item">
+              <i class="fas fa-briefcase"></i>
+              <span>Open to Work</span>
+            </div>
+            <div class="fact-item">
+              <i class="fas fa-language"></i>
+              <span>English · Learning Japanese</span>
+            </div>
+            <div class="fact-item">
+              <i class="fas fa-code"></i>
+              <span>Backend Specialist</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="code-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="code-filename">Gokul.java</span>
+            </div>
+            <div class="code-body">
+              <pre><code><span class="c-keyword">public class</span> <span class="c-class">Gokul</span> <span class="c-keyword">extends</span> <span class="c-class">Developer</span> {
+
+  <span class="c-keyword">private</span> <span class="c-type">String</span> role     = <span class="c-string">"Backend Dev"</span>;
+  <span class="c-keyword">private</span> <span class="c-type">String</span> location = <span class="c-string">"Japan"</span>;
+  <span class="c-keyword">private</span> <span class="c-type">String[]</span> stack = {
+    <span class="c-string">"Java"</span>, <span class="c-string">"Spring Boot"</span>, <span class="c-string">"MySQL"</span>
+  };
+
+  <span class="c-annotation">@Override</span>
+  <span class="c-keyword">public</span> <span class="c-type">String</span> <span class="c-method">getGoal</span>() {
+    <span class="c-keyword">return</span> <span class="c-string">"Ship great software"</span>;
+  }
+
+  <span class="c-keyword">public boolean</span> <span class="c-method">isAvailable</span>() {
+    <span class="c-keyword">return true</span>; <span class="c-comment">// hire me!</span>
+  }
+
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 02 — skills</span>
+        <h2 class="section-title">Technical <span class="highlight">Arsenal</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Programming -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+              <span>Java</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-cubes"></i>
+              <span>OOP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+              <span>HTML5</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+              <span>CSS3</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <i class="fas fa-plug"></i>
+              <span>REST APIs</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" />
+              <span>Spring Boot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+              <span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Computer Science -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+            <h3>Computer Science</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <i class="fas fa-project-diagram"></i>
+              <span>Data Structures</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-chart-line"></i>
+              <span>Algorithms</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-sort-amount-up"></i>
+              <span>Arrays</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-font"></i>
+              <span>Strings</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-link"></i>
+              <span>Linked Lists</span>
+            </div>
+            <div class="skill-pill">
+              <i class="fas fa-tachometer-alt"></i>
+              <span>Time &amp; Space Complexity</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
+              <span>Git</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+              <span>GitHub</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL Workbench" />
+              <span>MySQL Workbench</span>
+            </div>
+            <div class="skill-pill">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" alt="Eclipse IDE" />
+              <span>Eclipse IDE</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 03 — projects</span>
+        <h2 class="section-title">What I've <span class="highlight">Built</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-number">01</div>
+            <div class="project-header">
+              <div class="project-icon-wrap">
+                <i class="fas fa-dumbbell"></i>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Gym Workout Tracker</h3>
+              <p class="project-description">
+                A console-based Java application for tracking gym workouts. Users can record exercises, sets, and reps — then review their full workout history to monitor training progress over time. All data is persisted in a MySQL database.
+              </p>
+              <div class="project-features">
+                <span class="feature-tag"><i class="fas fa-check"></i> Add workout records</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> Track sets &amp; reps</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> View workout history</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> MySQL persistence</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span class="tech-badge">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" />Java
+                </span>
+                <span class="tech-badge">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" />MySQL
+                </span>
+                <span class="tech-badge">JDBC</span>
+                <span class="tech-badge">OOP</span>
+              </div>
+              <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="project-cta">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-number">02</div>
+            <div class="project-header">
+              <div class="project-icon-wrap">
+                <i class="fas fa-music"></i>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Music App
+                <span style="font-size:0.75rem; color:var(--accent-primary); font-family:var(--font-mono); font-weight:400;">Backend System</span>
+              </h3>
+              <p class="project-description">
+                A backend system inspired by Spotify, built with Java and Spring Boot. Supports user authentication, registration, and login through structured REST APIs. User data is securely stored in MySQL. I cloned the base project from GitHub and independently modified the backend logic, improved the API structure, and integrated database connectivity to deepen my understanding of real-world backend development.
+              </p>
+              <div class="project-features">
+                <span class="feature-tag"><i class="fas fa-check"></i> User Auth (Login &amp; Signup)</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> REST API Design</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> MySQL Integration</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> Backend Logic Modification</span>
+                <span class="feature-tag"><i class="fas fa-check"></i> API Structure Improvement</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span class="tech-badge">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" />Java
+                </span>
+                <span class="tech-badge">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="" />Spring Boot
+                </span>
+                <span class="tech-badge">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" />MySQL
+                </span>
+                <span class="tech-badge">REST API</span>
+              </div>
+              <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="project-cta">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ GITHUB CTA ═══════════════ -->
+  <section class="github-section section" id="github">
+    <div class="container">
+      <div class="github-cta-card">
+        <div class="github-cta-glow"></div>
+        <div class="github-cta-content">
+          <div class="github-cta-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="github-cta-text">
+            <h2>Explore My GitHub</h2>
+            <p>Browse my repositories, backend projects, and all open-source work. Contributions welcome!</p>
+          </div>
+          <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fab fa-github"></i>
+            <span>github.com/Gokuldeveloper7</span>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+        <div class="github-cta-decoration">
+          <span class="gh-dec-line"></span>
+          <span class="gh-dec-dot"></span>
+          <span class="gh-dec-line"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 04 — contact</span>
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+      </div>
+      <p class="contact-intro">
+        I'm actively looking for backend developer opportunities in Japan. Whether you have a position, a project, or just want to say hello — my inbox is open.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- ✅ EMAIL CARD — simple mailto, no JavaScript needed -->
+        <a href="mailto:gokuls2k01@gmail.com" class="contact-card">
+          <div class="contact-card-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-card-body">
+            <h4>Email</h4>
+            <span>gokuls2k01@gmail.com</span>
+          </div>
+          <i class="fas fa-arrow-right contact-card-arrow"></i>
+        </a>
+
+        <!-- ✅ GITHUB CARD -->
+        <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-card-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="contact-card-body">
+            <h4>GitHub</h4>
+            <span>github.com/Gokuldeveloper7</span>
+          </div>
+          <i class="fas fa-arrow-right contact-card-arrow"></i>
+        </a>
+
+        <!-- ✅ LINKEDIN CARD -->
+        <a href="https://www.linkedin.com/in/gokulsadhasivam/" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-card-icon">
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+          <div class="contact-card-body">
+            <h4>LinkedIn</h4>
+            <span>linkedin.com/in/gokulsadhasivam</span>
+          </div>
+          <i class="fas fa-arrow-right contact-card-arrow"></i>
+        </a>
+
+      </div>
+
+      <div class="resume-cta">
+        <a href="Resume.pdf/resume.pdf" download class="btn btn-primary btn-large">
+          <i class="fas fa-file-pdf"></i>
+          <span>Download Resume</span>
+          <i class="fas fa-download"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-logo">{G}</span>
+          <span class="footer-copy">&copy; 2026 Sadhasivam Gokul</span>
+        </div>
+        <span class="footer-tagline">Designed &amp; Built by Gokul</span>
+        <div class="footer-links">
+          <a href="https://github.com/Gokuldeveloper7" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/gokulsadhasivam/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:gokuls2k01@gmail.com" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/canvas.js"></script>
+
+</body>
+</html>
+            <i class="fas fa-envelope"></i>
